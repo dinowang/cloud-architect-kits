@@ -65,6 +65,15 @@ const plugins = [
     sourcePath: path.join(rootDir, 'src/drawio/iconlib/out'),
     links: null,
     description: 'Cloud Architect Kits icon libraries for Draw.io'
+  },
+  {
+    name: 'lucidchart',
+    displayName: 'Lucidchart Shape Libraries',
+    sourcePath: path.join(rootDir, 'src/lucidchart/extension/out'),
+    links: [
+      { "name": "Download package", "path": "lucidchart/cloud-architect-kits-lucidchart-shapes.zip" }
+    ],
+    description: 'Cloud Architect Kits extension package for Lucidchart'
   }
 ];
 

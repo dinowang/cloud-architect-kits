@@ -160,6 +160,7 @@ function packagesList() {
     '- **PowerPoint Add-in**: `cloud-architect-kits-powerpoint-addin.zip`',
     '- **Google Slides Add-on**: `cloud-architect-kits-google-slides-addon.zip`',
     '- **Draw.io Icon Libraries**: `cloud-architect-kits-drawio-iconlib.zip`',
+    '- **Lucidchart Shape Libraries**: `cloud-architect-kits-lucidchart-shapes.zip`',
     '- **VSCode Extension**: `cloud-architect-kits-vscode-extension-1.0.0.vsix`',
     '',
     '### Installation Instructions',

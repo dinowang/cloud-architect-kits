@@ -9,6 +9,7 @@ FIGMA_DIR="$PROJECT_ROOT/src/figma/plugin"
 PPT_DIR="$PROJECT_ROOT/src/powerpoint/add-in"
 GSLIDES_DIR="$PROJECT_ROOT/src/google-slides/addon"
 DRAWIO_DIR="$PROJECT_ROOT/src/drawio/iconlib"
+LUCIDCHART_DIR="$PROJECT_ROOT/src/lucidchart/extension"
 VSCODE_DIR="$PROJECT_ROOT/src/vscode/extension"
 DIST_DIR="$PROJECT_ROOT/dist"
 
@@ -111,8 +112,17 @@ fi
 npm run build
 echo ""
 
-# Step 7: Build VSCode extension
-echo "==> Step 7: Building VSCode extension..."
+# Step 7: Build Lucidchart shape libraries
+echo "==> Step 7: Building Lucidchart shape libraries..."
+cd "$LUCIDCHART_DIR"
+if [ ! -d "node_modules" ]; then
+    npm install
+fi
+npm run build
+echo ""
+
+# Step 8: Build VSCode extension
+echo "==> Step 8: Building VSCode extension..."
 cd "$VSCODE_DIR"
 if [ ! -d "node_modules" ]; then
     npm install
@@ -120,14 +130,14 @@ fi
 npm run package
 echo ""
 
-# Step 8: Build postbuild aggregation
-echo "==> Step 8: Building postbuild aggregation..."
+# Step 9: Build postbuild aggregation
+echo "==> Step 9: Building postbuild aggregation..."
 cd "$PROJECT_ROOT/src/postbuild"
 npm run build
 echo ""
 
-# Step 9: Package to dist
-echo "==> Step 9: Packaging to dist..."
+# Step 10: Package to dist
+echo "==> Step 10: Packaging to dist..."
 rm -rf "$DIST_DIR"
 mkdir -p "$DIST_DIR"
 
@@ -154,6 +164,11 @@ echo "--- Packaging Draw.io libraries..."
 cd "$DRAWIO_DIR/out"
 zip -r "$DIST_DIR/cloud-architect-kits-drawio-iconlib.zip" .
 echo "✓ Created: cloud-architect-kits-drawio-iconlib.zip"
+
+# Copy Lucidchart extension package
+echo "--- Packaging Lucidchart shape libraries..."
+cp "$LUCIDCHART_DIR/out/cloud-architect-kits-lucidchart-shapes.zip" "$DIST_DIR/"
+echo "✓ Copied: cloud-architect-kits-lucidchart-shapes.zip"
 
 # Copy VSCode extension .vsix
 echo "--- Packaging VSCode extension..."

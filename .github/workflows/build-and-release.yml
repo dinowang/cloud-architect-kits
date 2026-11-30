@@ -110,6 +110,14 @@ jobs:
           npm ci
           npm run build
 
+      - name: Build Lucidchart shape libraries
+        working-directory: src/lucidchart/extension
+        env:
+          LUCID_PACKAGE_ID: ${{ vars.LUCID_PACKAGE_ID }}
+        run: |
+          npm ci
+          npm run build
+
       - name: Build VSCode extension
         working-directory: src/vscode/extension
         run: |
@@ -163,6 +171,9 @@ jobs:
           cd src/drawio/iconlib/out
           zip -r $GITHUB_WORKSPACE/dist/cloud-architect-kits-drawio-iconlib.zip .
           cd $GITHUB_WORKSPACE
+
+          # Lucidchart
+          cp src/lucidchart/extension/out/cloud-architect-kits-lucidchart-shapes.zip dist/
 
           # VSCode
           if [ -f src/vscode/extension/*.vsix ]; then
@@ -257,6 +268,7 @@ jobs:
           - **PowerPoint Add-in**: `cloud-architect-kits-powerpoint-addin.zip`
           - **Google Slides Add-on**: `cloud-architect-kits-google-slides-addon.zip`
           - **Draw.io Icon Libraries**: `cloud-architect-kits-drawio-iconlib.zip`
+          - **Lucidchart Shape Libraries**: `cloud-architect-kits-lucidchart-shapes.zip`
           - **VSCode Extension**: `cloud-architect-kits-vscode-extension-1.0.0.vsix`
 
           ### Installation Instructions
@@ -276,6 +288,7 @@ jobs:
             dist/cloud-architect-kits-powerpoint-addin.zip
             dist/cloud-architect-kits-google-slides-addon.zip
             dist/cloud-architect-kits-drawio-iconlib.zip
+            dist/cloud-architect-kits-lucidchart-shapes.zip
             dist/cloud-architect-kits-vscode-extension-*.vsix
           draft: false
           prerelease: false
