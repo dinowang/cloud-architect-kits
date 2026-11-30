@@ -10,6 +10,7 @@ A comprehensive toolkit bringing professional cloud architecture and technology 
 - **📊 [PowerPoint Add-in](./src/powerpoint)** - Add icons to PowerPoint presentations
 - **📈 [Google Slides Add-on](./src/google-slides)** - Add icons to Google Slides presentations
 - **📐 [Draw.io Icon Libraries](./src/drawio)** - Import icons into Draw.io diagrams
+- **🧩 [Lucidchart Shape Libraries](./src/lucidchart)** - Add source-specific shape libraries to Lucidchart
 - **💻 [VSCode Extension](./src/vscode)** - Insert icons into text files
 - **🔧 Unified Icon System** - Consistent library across all platforms
 - **☁️ Azure Deployment** - Host PowerPoint add-in on Azure Static Web Apps
@@ -99,6 +100,18 @@ Then install the generated `.vsix` file in VSCode.
 
 📖 [Detailed VSCode Instructions →](./src/vscode/INSTALL.md)
 
+### For Lucidchart Users
+
+```bash
+cd src/lucidchart/extension
+npm install
+LUCID_PACKAGE_ID="<developer-portal-package-uuid>" npm run build
+```
+
+Upload the generated `out/cloud-architect-kits-lucidchart-shapes.zip` to the Lucid Developer Portal, or test the shape libraries locally with `npm run test:shapes`.
+
+📖 [Detailed Lucidchart Instructions →](./src/lucidchart/INSTALL.md)
+
 ## ✨ Features
 
 - **🔍 Smart Search** - Filter by name, source, or category
@@ -125,10 +138,10 @@ Then install the generated `.vsix` file in VSCode.
                  │            - Create icons-data.js
        ┌─────────┴──────────────────────┐
        │         │         │      │      │
-  ┌────▼─────┐ ┌▼──────┐ ┌▼──────┐ ┌▼──────┐ ┌▼──────┐
-  │  Figma   │ │ PPT   │ │Google │ │Draw.io│ │VSCode │
-  │  Plugin  │ │Add-in │ │Slides │ │Library│ │  Ext  │
-  └──────────┘ └───────┘ └───────┘ └───────┘ └───────┘
+  ┌────▼─────┐ ┌▼──────┐ ┌▼──────┐ ┌▼──────┐ ┌▼──────┐ ┌▼──────┐
+  │  Figma   │ │ PPT   │ │Google │ │Draw.io│ │Lucid │ │VSCode │
+  │  Plugin  │ │Add-in │ │Slides │ │Library│ │Shapes│ │  Ext  │
+  └──────────┘ └───────┘ └───────┘ └───────┘ └──────┘ └───────┘
 ```
 
 **Benefits:**
@@ -184,12 +197,20 @@ cloud-architect-kits/
 │   │       ├── Sidebar*.html   # Generated UI parts
 │   │       └── build.js        # Build script
 │   │
-│   └── drawio/                  # Draw.io icon libraries
+│   ├── drawio/                  # Draw.io icon libraries
 │       ├── README.md           # Library docs
 │       ├── INSTALL.md          # Install guide
 │       └── iconlib/            # Generator code
 │           ├── generate-library.js
 │           └── build.js        # Build script
+│   │
+│   └── lucidchart/              # Lucidchart shape libraries
+│       ├── README.md           # Shape library docs
+│       ├── INSTALL.md          # Install and publishing guide
+│       └── extension/          # Lucid extension package
+│           ├── generate-libraries.js
+│           ├── validate-libraries.js
+│           └── bundle.js
 │
 ├── scripts/                     # Download & build scripts
 │   ├── download-*.sh           # Icon source downloaders
@@ -199,7 +220,8 @@ cloud-architect-kits/
     ├── figma-plugin/
     ├── powerpoint-addin/
     ├── google-slides-addon/
-    └── drawio-iconlib/
+    ├── drawio-iconlib/
+    └── lucidchart-shapes/
 ```
 
 ## 🛠️ Development
@@ -233,6 +255,10 @@ npm run build
 # 5. Build Draw.io icon libraries
 cd ../../drawio/iconlib
 npm run build
+
+# 6. Build Lucidchart shape libraries
+cd ../../lucidchart/extension
+npm run build
 ```
 
 ## 📚 Documentation
@@ -242,6 +268,7 @@ npm run build
 - **[PowerPoint Add-in](./src/powerpoint/README.md)** - PowerPoint-specific docs
 - **[Google Slides Add-on](./src/google-slides/README.md)** - Google Slides-specific docs
 - **[Draw.io Icon Libraries](./src/drawio/README.md)** - Draw.io-specific docs
+- **[Lucidchart Shape Libraries](./src/lucidchart/README.md)** - Lucidchart-specific docs
 - **[Prebuild System](./src/prebuild/README.md)** - Icon processing docs
 
 ## 🎯 Use Cases
@@ -296,6 +323,13 @@ npm run build
 - **Node.js** 14+
 - **npm**
 - **Web browser** or **Draw.io Desktop App**
+
+### Lucidchart Shape Libraries
+
+- **Node.js** 20+
+- **npm**
+- **Lucidchart account**
+- **Lucid Developer Portal access** (for package upload)
 
 ## 📄 License
 

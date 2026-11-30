@@ -8,6 +8,7 @@ This document provides installation instructions for all Cloud Architect Kits pa
 - [PowerPoint Add-in](#powerpoint-add-in)
 - [Google Slides Add-on](#google-slides-add-on)
 - [Draw.io Icon Libraries](#drawio-icon-libraries)
+- [Lucidchart Shape Libraries](#lucidchart-shape-libraries)
 - [VS Code Extension](#vs-code-extension)
 
 ---
@@ -134,6 +135,30 @@ For detailed instructions, see [src/drawio/INSTALL.md](src/drawio/INSTALL.md)
 
 ---
 
+## Lucidchart Shape Libraries
+
+### Installation
+
+1. Download `cloud-architect-kits-lucidchart-shapes.zip` from Releases.
+2. Create or open the Cloud Architect Kits extension in the Lucid Developer Portal.
+3. Open **Packages** → **New Version**.
+4. Upload the ZIP file.
+5. Install the extension for yourself, your Lucid account, or the Marketplace after the appropriate publication approval.
+
+### Usage
+
+1. Open an existing Lucidchart document.
+2. Open **Shapes** → **Browse all shapes**.
+3. Enable the required Cloud Architect libraries.
+4. Search or browse for an icon.
+5. Drag the icon onto the canvas.
+
+The package contains the same 12 icon sources as the rest of Cloud Architect Kits. Review the `marketplaceReviewRequired` sources in `src/lucidchart/extension/source-policy.json` before public Marketplace submission.
+
+For detailed instructions, see [src/lucidchart/INSTALL.md](src/lucidchart/INSTALL.md).
+
+---
+
 ## VS Code Extension
 
 ### Installation
@@ -189,6 +214,7 @@ cd cloud-architect-kits
 - **PowerPoint**: Add-in requires Microsoft 365 or PowerPoint 2016+
 - **Google Slides**: Requires Google Apps Script API enabled
 - **Draw.io**: Compatible with desktop app and web version
+- **Lucidchart**: Requires a published private/Marketplace extension or a Developer Mode test
 - **VS Code**: Requires VS Code 1.80.0 or higher
 
 ---
