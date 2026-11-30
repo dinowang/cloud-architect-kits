@@ -1,0 +1,10 @@
+{
+  "Microsoft Azure::Foundry Control Plane": {
+    "viewBox": "0 0 18 18",
+    "reason": "The upstream SVG misspells viewBox as xviewBox."
+  },
+  "TheSVG::Logitech G": {
+    "viewBox": "0 0 110 29",
+    "reason": "The upstream SVG declares a zero-width, zero-height viewBox despite containing visible paths."
+  }
+}

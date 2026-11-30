@@ -1,0 +1,26 @@
+{
+  "included": [
+    "AWS",
+    "Microsoft Azure",
+    "Microsoft Entra",
+    "Microsoft Fabric",
+    "Microsoft 365",
+    "Microsoft Dynamics 365",
+    "Microsoft Power Platform",
+    "CNCF Kubernetes",
+    "Gilbarbara",
+    "Lobe-icons",
+    "TheSVG",
+    "Google Cloud Platform"
+  ],
+  "marketplaceReviewRequired": [
+    "AWS",
+    "Microsoft Azure",
+    "Microsoft Entra",
+    "Microsoft 365",
+    "Microsoft Dynamics 365",
+    "Microsoft Power Platform",
+    "Gilbarbara",
+    "Google Cloud Platform"
+  ]
+}

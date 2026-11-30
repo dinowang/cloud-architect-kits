@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "extensions": [],
+  "shapeLibraries": [
+    {
+      "name": "cloud-architect-aws",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-aws.lcsz"
+    },
+    {
+      "name": "cloud-architect-cncf-kubernetes",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-cncf-kubernetes.lcsz"
+    },
+    {
+      "name": "cloud-architect-gilbarbara",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-gilbarbara.lcsz"
+    },
+    {
+      "name": "cloud-architect-google-cloud-platform",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-google-cloud-platform.lcsz"
+    },
+    {
+      "name": "cloud-architect-lobe-icons",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-lobe-icons.lcsz"
+    },
+    {
+      "name": "cloud-architect-microsoft-365",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-microsoft-365.lcsz"
+    },
+    {
+      "name": "cloud-architect-microsoft-azure",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-microsoft-azure.lcsz"
+    },
+    {
+      "name": "cloud-architect-microsoft-dynamics-365",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-microsoft-dynamics-365.lcsz"
+    },
+    {
+      "name": "cloud-architect-microsoft-entra",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-microsoft-entra.lcsz"
+    },
+    {
+      "name": "cloud-architect-microsoft-fabric",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-microsoft-fabric.lcsz"
+    },
+    {
+      "name": "cloud-architect-microsoft-power-platform",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-microsoft-power-platform.lcsz"
+    },
+    {
+      "name": "cloud-architect-thesvg",
+      "product": "chart",
+      "lcszPath": "shapelibraries/cloud-architect-thesvg.lcsz"
+    }
+  ],
+  "oauthProviders": [],
+  "dataConnectors": []
+}

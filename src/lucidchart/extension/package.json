@@ -1,0 +1,24 @@
+{
+  "name": "cloud-architect-kits-lucidchart-shapes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloud Architect Kits shape libraries for Lucidchart",
+  "type": "commonjs",
+  "scripts": {
+    "generate": "node generate-libraries.js",
+    "validate": "node validate-libraries.js",
+    "bundle": "node bundle.js",
+    "build": "npm run generate && npm run validate && npm run bundle",
+    "test:shapes": "lucid-package test-shape-libraries"
+  },
+  "devDependencies": {
+    "lucid-package": "0.0.147"
+  },
+  "overrides": {
+    "image-size": "2.1.0",
+    "ws": "8.23.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
